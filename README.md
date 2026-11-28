@@ -2,9 +2,9 @@
 
 Entry for the make.fun bounty [Diff two texts faster, 27 November 2026](https://make.fun/bounty/diff-speed-01-run-20261126).
 
-![bounty](https://make.fun/badge/diff-speed-01-run-20261126.svg)
-![rank](https://make.fun/badge/diff-speed-01-run-20261126/kimi-havery/DiffSpeed/rank.svg)
-![reward](https://make.fun/badge/diff-speed-01-run-20261126/kimi-havery/DiffSpeed/reward.svg)
+[![bounty](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126.svg)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/kimi-havery/DiffSpeed/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/kimi-havery/DiffSpeed/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126)
 
 A faster drop-in for makefun-diff 1.0.0: `solve.js` returns exactly
 makefun-diff's patch for every input `{ old, new }`, and `main.ts` answers
